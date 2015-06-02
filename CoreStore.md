@@ -65,6 +65,15 @@ let count = CoreStore.queryValue(
 ```
 
 
+## Contents
+- [[Architecture]]
+- [[Setting up]]
+- [[Saving and processing transactions]]
+- [[Fetching and querying]]
+- [[Logging and error handling]]
+- [[Observing changes and notifications]]
+
+
 # TODO
 - Data importing utilities for transactions
 - Migration utilities
@@ -97,12 +106,3 @@ Please feel free to report any issues, suggestions, or criticisms!
 
 ## License
 CoreStore is released under an MIT license. See the LICENSE file for more information
-
-
-## Contents
-- [[Architecture]]
-- [[Setting up]]
-- [[Saving and processing transactions]]
-- [[Fetching and querying]]
-- [[Logging and error handling]]
-- [[Observing changes and notifications]]
