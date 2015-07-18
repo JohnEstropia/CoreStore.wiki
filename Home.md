@@ -24,7 +24,6 @@ Unleashing the real power of Core Data with the elegance and safety of Swift
 
 
 ## Contents
-
 - [[TL;DR (a.k.a. sample codes)]]
 - [[Architecture]]
 - CoreStore Tutorials (All of these have demos in the **CoreStoreDemo** app project!)
