@@ -30,6 +30,7 @@ Unleashing the real power of Core Data with the elegance and safety of Swift
     - [[Setting up]]
     - [[Migrations]]
         - Incremental migrations
+        - Forecasting migrations
     - [[Saving and processing transactions]]
         - Transaction types
             - Asynchronous transactions
