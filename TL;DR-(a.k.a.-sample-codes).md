@@ -9,8 +9,8 @@ CoreStore.defaultStack = DataStack(
 Adding a store:
 ```swift
 do {
-    try CoreStore.addSQLiteStore(
-        fileName: "MyStore.sqlite",
+    try CoreStore.addStorage(
+        SQLiteStore(fileName: "MyStore.sqlite"),
         completion: { (result) -> Void in
             // ...
         }
